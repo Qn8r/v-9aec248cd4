@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<script>/* test helper: ?bg keeps drawing when the page is in a hidden pane (timers instead of animation frames) */ if (/[?&]bg\b/.test(location.search)) { window.requestAnimationFrame = f => setTimeout(() => f(performance.now()), 16); window.cancelAnimationFrame = id => clearTimeout(id) }</script>
+<meta charset="utf-8"><meta name="robots" content="noindex, nofollow"><style>[data-a="plans"]{display:none!important}</style><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>فيلا القيروان</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23125D55'/><path d='M6 25 16 7l10 18z' fill='%23EADBC4'/></svg>">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="فيلا القيروان"><meta name="theme-color" content="#1d1613">
+<link rel="preload" href="fonts/alexandria-arabic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="module" crossorigin src="./assets/index-CnQvF3UX.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DaBqK9fh.css">
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="tags"></div>
+<div id="hud" hidden>
+  <div id="cross"></div><div id="prompt"></div>
+  <header><div id="place"><small>فيلا القيروان</small><h2 id="room">الشارع</h2><span id="area"></span></div></header>
+  <div id="compass"><div id="strip"></div></div>
+  <canvas id="map" width="300" height="220" title="المخطط"></canvas>
+  <nav id="bar">
+    <button data-a="places"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.1-7-11a7 7 0 0 1 14 0c0 4.900-7 11-7 11z"/><circle cx="12" cy="10" r="2.500"/></svg><span>الأماكن</span></button>
+    <button data-a="marks"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V10l3-2v13M10 21V4l4-2v19M16 21V9l3 2v10"/></svg><span>المعالم</span></button>
+    <button data-a="time"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/></svg><span>الوقت</span></button>
+    <button data-a="style"><svg viewBox="0 0 24 24"><path d="M3 21V9l6-5 6 5v12M15 21h6V12l-6-3M7 21v-5h4v5M9 10v.010"/></svg><span>الطراز</span></button>
+    <button data-a="lights"><svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.600 10.800c.6.500.9 1.200.9 2.200h5.400c0-1 .3-1.700.9-2.200A6 6 0 0 0 12 3z"/></svg><span>الإنارة</span></button>
+    <button data-a="guide"><svg viewBox="0 0 24 24"><path d="M3 17 17 3l4 4L7 21zM7 13l2 2M10 10l3 3M13 7l2 2"/></svg><span>الدليل</span></button>
+    <button data-a="plans"><svg viewBox="0 0 24 24"><path d="M4 3h16v18H4zM4 9h9v12M13 13h7M8 3v3"/></svg><span>المخططات</span></button>
+    <button data-a="view"><svg viewBox="0 0 24 24"><path d="M2 12s3.600-7 10-7 10 7 10 7-3.600 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><span>العرض</span></button>
+    <button data-a="cut"><svg viewBox="0 0 24 24"><path d="M12 3 3 8l9 5 9-5zM3 12.500l9 5 9-5M3 17l9 5 9-5"/></svg><span>المجسّم</span></button>
+    <button data-a="fly"><svg viewBox="0 0 24 24"><circle cx="5" cy="6" r="3"/><circle cx="19" cy="6" r="3"/><circle cx="5" cy="18" r="3"/><circle cx="19" cy="18" r="3"/><path d="M7 8l3 3M17 8l-3 3M7 16l3-3M17 16l-3-3M10 10h4v4h-4z"/></svg><span>الطائرة</span></button>
+    <button data-a="tour"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg><span>الجولة</span></button>
+    <button data-a="photo"><svg viewBox="0 0 24 24"><path d="M4 7h4l2-3h4l2 3h4v13H4z"/><circle cx="12" cy="13" r="4"/></svg><span>التصوير</span></button>
+    <button data-a="full"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg><span>ملء الشاشة</span></button>
+    <button data-a="set"><svg viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg><span>الإعدادات</span></button>
+  </nav>
+  <section class="panel" id="p-places"></section>
+  <section class="panel" id="p-time">
+    <h3>وقت اليوم <output id="clock">٩:٠٠</output></h3>
+    <canvas id="arc" width="560" height="150"></canvas>
+    <input id="hour" type="range" min="0" max="24" step="0.05" value="9" aria-label="الساعة">
+    <div class="row" id="presets"></div>
+    <div class="row"><button id="lapse">تسريع اليوم</button></div>
+    <p id="suninfo"></p>
+  </section>
+  <section class="panel" id="p-style"><h3>تصميم الواجهة</h3><div class="grid big" id="styles"></div><h3 class="t2">ديكور الداخل</h3><div class="grid big" id="decor"></div><h3 class="t2">عدد أفراد الأسرة · توزيع الغرف</h3><div class="grid big" id="layout"></div><label>لون الزجاج (المسموح في الدليل ص ٣٦)</label><div class="row sys" id="glass"></div><div class="row"><button id="clone">طبّق تصميمي على كل البيوت</button><button id="dims">مقاسات الغرف</button></div><p>كل التصاميم بنفس الكتلة والارتدادات والارتفاعات والفتحات، وبألوان من لوحة الدليل.</p></section>
+  <section class="panel" id="p-lights"><h3>إنارة البيت</h3><div class="row"><button id="lon">إضاءة الكل</button><button id="loff">إطفاء الكل</button></div><div id="lamps"></div></section>
+  <section class="panel" id="p-view"><h3>طريقة العرض</h3><div class="row" id="views"></div><div class="row sys" id="sysl"></div><p id="sysn" hidden>مسارات استرشادية للتصوّر. التصميم التنفيذي من مهندس معتمد.</p></section>
+  <section class="panel" id="p-marks"><h3>معالم الرياض من سطحك</h3><table id="marks"></table><p>المسافة والاتجاه والارتفاع حقيقية. الرؤية محسوبة من ارتفاع العين فوق جلسة السطح، مقابل ارتفاعات البيوت المجاورة. © OpenStreetMap contributors</p></section>
+  <section class="panel" id="p-guide"></section>
+  <section class="panel" id="p-cut"><h3>المجسّم المقطوع</h3><div class="row" id="cuts"></div><p class="pc-only">اسحب للدوران، وقرّب بالعجلة.</p><p class="touch-only">اسحب بإصبع للدوران، وقرّب بإصبعين.</p></section>
+  <section class="panel" id="p-set">
+    <h3>الإعدادات</h3><label>جودة الرسم</label><div class="row" id="quality"></div>
+    <label>زاوية الرؤية <output id="fovv">62°</output></label><input type="range" id="fov" min="40" max="90" step="1" value="62">
+    <div id="adv"></div>
+    <label>اللون الرئيسي للواجهة</label><div class="sw" id="sw-main"></div><label>اللون الثانوي</label><div class="sw" id="sw-sec"></div>
+    <div class="row"><button id="snd">الصوت</button><button id="full">ملء الشاشة</button></div>
+    <p id="stats"></p>
+  </section>
+  <div id="photo" hidden><span id="pstat"></span><button id="shot">حفظ الصورة</button><button id="pexit">خروج</button></div>
+  <div id="probe" hidden></div><div id="legend" hidden><span>معتم</span><i></i><span>ساطع</span></div><div id="free">انقر للعودة إلى المشي</div><div id="cap"></div><div id="toast"></div><div id="stick"><i></i></div><button id="back" hidden aria-label="رجوع إلى المشي">رجوع</button><div id="tbtn"><button id="tmenu">القائمة</button><button id="trun">جري</button><button id="tjump">قفز</button><button id="tuse">تفاعل</button></div>
+</div>
+<div id="start">
+  <div class="inner">
+    <div class="band"></div>
+    <p class="k">حي القيروان · الرياض</p>
+    <h1>فيلا القيروان</h1>
+    <p class="s">تجوّل داخل بيتك قبل أن يُبنى. تصميم نجدي معاصر حول فناء، وفق الدليل التصميمي «فيلا B» للهيئة الملكية لمدينة الرياض.</p>
+    <div id="load"><b id="lt">جارٍ التحضير</b><div><i id="lb"></i></div></div>
+    <div id="go" hidden><button id="enter">ادخل الفيلا</button><button id="entert" class="g">جولة موجّهة</button></div>
+    <p id="tkeys">المقود للمشي، واسحب الشاشة للنظر، وزر «تفاعل» للأبواب والأجهزة.</p><dl id="keys"><div><dt>W A S D</dt><dd>المشي</dd></div><div><dt>الفأرة</dt><dd>النظر</dd></div><div><dt>Shift</dt><dd>الجري</dd></div><div><dt>E</dt><dd>فتح وتشغيل</dd></div><div><dt>L</dt><dd>إضاءة الغرفة</dd></div><div><dt>Esc</dt><dd>تحرير المؤشر</dd></div></dl>
+    <p class="n">تصوّر مبدئي للعرض وليس رسماً هندسياً.</p>
+    <div class="band b"></div>
+  </div>
+</div>
+<button id="uit" aria-label="إظهار الأزرار وإخفاؤها"><i></i></button>
+</body></html>

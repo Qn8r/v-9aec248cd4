@@ -1,0 +1,420 @@
+{
+ "crack_a": {
+  "x": 0,
+  "y": 0,
+  "w": 2,
+  "h": 2,
+  "size": [
+   2.4,
+   2.4
+  ],
+  "surface": "road"
+ },
+ "dust_a": {
+  "x": 2,
+  "y": 0,
+  "w": 2,
+  "h": 2,
+  "size": [
+   3.0,
+   3.0
+  ],
+  "surface": "any"
+ },
+ "crack_b": {
+  "x": 4,
+  "y": 0,
+  "w": 2,
+  "h": 1,
+  "size": [
+   2.4,
+   1.2
+  ],
+  "surface": "road"
+ },
+ "crack_sealed": {
+  "x": 6,
+  "y": 0,
+  "w": 2,
+  "h": 1,
+  "size": [
+   3.0,
+   1.5
+  ],
+  "surface": "road"
+ },
+ "patch": {
+  "x": 4,
+  "y": 1,
+  "w": 2,
+  "h": 1,
+  "size": [
+   2.4,
+   1.2
+  ],
+  "surface": "road"
+ },
+ "skid_a": {
+  "x": 6,
+  "y": 1,
+  "w": 2,
+  "h": 1,
+  "size": [
+   4.0,
+   2.0
+  ],
+  "surface": "road"
+ },
+ "skid_b": {
+  "x": 0,
+  "y": 2,
+  "w": 2,
+  "h": 1,
+  "size": [
+   4.0,
+   2.0
+  ],
+  "surface": "road"
+ },
+ "damp_a": {
+  "x": 2,
+  "y": 2,
+  "w": 2,
+  "h": 1,
+  "size": [
+   2.4,
+   1.2
+  ],
+  "surface": "any"
+ },
+ "sand_kerb_a": {
+  "x": 4,
+  "y": 2,
+  "w": 2,
+  "h": 1,
+  "size": [
+   3.0,
+   1.5
+  ],
+  "surface": "road"
+ },
+ "sand_kerb_b": {
+  "x": 6,
+  "y": 2,
+  "w": 2,
+  "h": 1,
+  "size": [
+   3.0,
+   1.5
+  ],
+  "surface": "pavement"
+ },
+ "wall_dirt_a": {
+  "x": 0,
+  "y": 3,
+  "w": 2,
+  "h": 1,
+  "size": [
+   3.0,
+   1.5
+  ],
+  "surface": "wall"
+ },
+ "wall_dirt_b": {
+  "x": 2,
+  "y": 3,
+  "w": 2,
+  "h": 1,
+  "size": [
+   3.0,
+   1.5
+  ],
+  "surface": "wall"
+ },
+ "give_way": {
+  "x": 4,
+  "y": 3,
+  "w": 2,
+  "h": 1,
+  "size": [
+   3.2,
+   1.6
+  ],
+  "surface": "road"
+ },
+ "parking_line": {
+  "x": 6,
+  "y": 3,
+  "w": 2,
+  "h": 1,
+  "size": [
+   2.6,
+   1.3
+  ],
+  "surface": "road"
+ },
+ "kerb_paint": {
+  "x": 0,
+  "y": 4,
+  "w": 2,
+  "h": 1,
+  "size": [
+   2.0,
+   1.0
+  ],
+  "surface": "pavement"
+ },
+ "stencil_3267": {
+  "x": 2,
+  "y": 4,
+  "w": 2,
+  "h": 1,
+  "size": [
+   1.2,
+   0.6
+  ],
+  "surface": "wall"
+ },
+ "tyre_tracks": {
+  "x": 4,
+  "y": 4,
+  "w": 2,
+  "h": 1,
+  "size": [
+   3.0,
+   1.5
+  ],
+  "surface": "road"
+ },
+ "rain_streak_a": {
+  "x": 6,
+  "y": 4,
+  "w": 1,
+  "h": 2,
+  "size": [
+   1.0,
+   2.0
+  ],
+  "surface": "wall"
+ },
+ "rain_streak_b": {
+  "x": 7,
+  "y": 4,
+  "w": 1,
+  "h": 2,
+  "size": [
+   1.0,
+   2.0
+  ],
+  "surface": "wall"
+ },
+ "rain_streak_c": {
+  "x": 0,
+  "y": 5,
+  "w": 1,
+  "h": 2,
+  "size": [
+   1.0,
+   2.0
+  ],
+  "surface": "wall"
+ },
+ "ac_drip": {
+  "x": 1,
+  "y": 5,
+  "w": 1,
+  "h": 2,
+  "size": [
+   0.8,
+   1.6
+  ],
+  "surface": "wall"
+ },
+ "arrow_straight": {
+  "x": 2,
+  "y": 5,
+  "w": 1,
+  "h": 2,
+  "size": [
+   1.6,
+   3.2
+  ],
+  "surface": "road"
+ },
+ "oil_a": {
+  "x": 3,
+  "y": 5,
+  "w": 1,
+  "h": 1,
+  "size": [
+   0.9,
+   0.9
+  ],
+  "surface": "road"
+ },
+ "oil_b": {
+  "x": 4,
+  "y": 5,
+  "w": 1,
+  "h": 1,
+  "size": [
+   0.9,
+   0.9
+  ],
+  "surface": "road"
+ },
+ "damp_b": {
+  "x": 5,
+  "y": 5,
+  "w": 1,
+  "h": 1,
+  "size": [
+   1.0,
+   1.0
+  ],
+  "surface": "any"
+ },
+ "dust_b": {
+  "x": 3,
+  "y": 6,
+  "w": 1,
+  "h": 1,
+  "size": [
+   1.2,
+   1.2
+  ],
+  "surface": "any"
+ },
+ "leaf_litter_a": {
+  "x": 4,
+  "y": 6,
+  "w": 1,
+  "h": 1,
+  "size": [
+   1.0,
+   1.0
+  ],
+  "surface": "pavement"
+ },
+ "leaf_litter_b": {
+  "x": 5,
+  "y": 6,
+  "w": 1,
+  "h": 1,
+  "size": [
+   1.0,
+   1.0
+  ],
+  "surface": "pavement"
+ },
+ "gravel": {
+  "x": 6,
+  "y": 6,
+  "w": 1,
+  "h": 1,
+  "size": [
+   0.8,
+   0.8
+  ],
+  "surface": "any"
+ },
+ "drain_grate": {
+  "x": 7,
+  "y": 6,
+  "w": 1,
+  "h": 1,
+  "size": [
+   0.6,
+   0.6
+  ],
+  "surface": "road"
+ },
+ "manhole_round": {
+  "x": 0,
+  "y": 7,
+  "w": 1,
+  "h": 1,
+  "size": [
+   0.9,
+   0.9
+  ],
+  "surface": "road"
+ },
+ "manhole_telecom": {
+  "x": 1,
+  "y": 7,
+  "w": 1,
+  "h": 1,
+  "size": [
+   0.8,
+   0.8
+  ],
+  "surface": "pavement"
+ },
+ "valve_cover": {
+  "x": 2,
+  "y": 7,
+  "w": 1,
+  "h": 1,
+  "size": [
+   0.35,
+   0.35
+  ],
+  "surface": "pavement"
+ },
+ "paint_touchup": {
+  "x": 3,
+  "y": 7,
+  "w": 1,
+  "h": 1,
+  "size": [
+   0.9,
+   0.9
+  ],
+  "surface": "wall"
+ },
+ "plaster_crack_a": {
+  "x": 4,
+  "y": 7,
+  "w": 1,
+  "h": 1,
+  "size": [
+   0.8,
+   0.8
+  ],
+  "surface": "wall"
+ },
+ "plaster_crack_b": {
+  "x": 5,
+  "y": 7,
+  "w": 1,
+  "h": 1,
+  "size": [
+   0.8,
+   0.8
+  ],
+  "surface": "wall"
+ },
+ "gum_spots": {
+  "x": 6,
+  "y": 7,
+  "w": 1,
+  "h": 1,
+  "size": [
+   1.0,
+   1.0
+  ],
+  "surface": "pavement"
+ },
+ "footprints": {
+  "x": 7,
+  "y": 7,
+  "w": 1,
+  "h": 1,
+  "size": [
+   1.0,
+   1.0
+  ],
+  "surface": "pavement"
+ }
+}
